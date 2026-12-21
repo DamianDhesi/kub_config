@@ -10,4 +10,4 @@ images:
   - name: freshrss/freshrss
     newTag: "1.31.0"
   - name: vaultwarden/server
-    newTag: "1.37.5"
+    newTag: "1.38.0"
