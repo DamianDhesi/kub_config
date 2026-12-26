@@ -8,6 +8,6 @@ resources:
 
 images:
   - name: freshrss/freshrss
-    newTag: "1.31.0"
+    newTag: "1.31.1"
   - name: vaultwarden/server
     newTag: "1.38.0"
